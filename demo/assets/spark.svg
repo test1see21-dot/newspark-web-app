@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="New Spark">
+  <defs>
+    <linearGradient id="ns-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD400"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+  <path fill="none" stroke="url(#ns-g)" stroke-width="3.5" stroke-linejoin="round"
+        d="M50 4 L57 36 L83 17 L64 43 L96 50 L64 57 L83 83 L57 64 L50 96 L43 64 L17 83 L36 57 L4 50 L36 43 L17 17 L43 36 Z"/>
+  <path fill="url(#ns-g)" d="M55 26 L38 54 H49 L44 74 L62 45 H51 Z"/>
+</svg>
